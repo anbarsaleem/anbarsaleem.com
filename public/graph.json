@@ -228,6 +228,17 @@
       ]
     },
     {
+      "id": "hashicorp-vault",
+      "label": "HashiCorp Vault",
+      "type": "skill",
+      "file": "skills/hashicorp-vault.md",
+      "proficiency": "intermediate",
+      "category": "tool",
+      "experience": [
+        "professional"
+      ]
+    },
+    {
       "id": "iac",
       "label": "IaC",
       "type": "skill",
@@ -330,6 +341,17 @@
       ]
     },
     {
+      "id": "n8n",
+      "label": "n8n",
+      "type": "skill",
+      "file": "skills/n8n.md",
+      "proficiency": "advanced",
+      "category": "tool",
+      "experience": [
+        "professional"
+      ]
+    },
+    {
       "id": "net",
       "label": ".NET",
       "type": "skill",
@@ -361,6 +383,17 @@
       "category": "infrastructure",
       "experience": [
         "personal",
+        "professional"
+      ]
+    },
+    {
+      "id": "okta",
+      "label": "Okta",
+      "type": "skill",
+      "file": "skills/okta.md",
+      "proficiency": "advanced",
+      "category": "platform",
+      "experience": [
         "professional"
       ]
     },
@@ -522,7 +555,8 @@
       "proficiency": "advanced",
       "category": "tool",
       "experience": [
-        "personal"
+        "personal",
+        "professional"
       ]
     },
     {
@@ -594,6 +628,17 @@
       "experience": "professional"
     },
     {
+      "id": "claude-apps-deployment-pipeline",
+      "label": "Claude Apps Deployment Pipeline",
+      "type": "project",
+      "file": "projects/claude-apps-deployment-pipeline.md",
+      "metrics": [
+        "Zero-touch provisioning of Okta OAuth clients and Vault secrets",
+        "Secure-by-default auth for every new deployment"
+      ],
+      "experience": "professional"
+    },
+    {
       "id": "concurrent-file-transfer-system",
       "label": "Concurrent File Transfer System",
       "type": "project",
@@ -643,6 +688,28 @@
         "Zero-downtime rolling deployments"
       ],
       "experience": "personal"
+    },
+    {
+      "id": "n8n-automation-platform",
+      "label": "n8n Automation Platform",
+      "type": "project",
+      "file": "projects/n8n-automation-platform.md",
+      "metrics": [
+        "Retired all Zapier workflows",
+        "8+ automations shipped"
+      ],
+      "experience": "professional"
+    },
+    {
+      "id": "okta-terraform-migration",
+      "label": "Okta Terraform Migration",
+      "type": "project",
+      "file": "projects/okta-terraform-migration.md",
+      "metrics": [
+        "Zero drift after migrating production Okta to Terraform",
+        "Daily drift alerts"
+      ],
+      "experience": "professional"
     },
     {
       "id": "packer-ami-pipeline",
@@ -697,6 +764,18 @@
       "metrics": [
         "300+ lines of code removed",
         "Multi-page navigation support added"
+      ],
+      "experience": "professional"
+    },
+    {
+      "id": "security-agent-coverage-audit",
+      "label": "Security Agent Coverage Audit",
+      "type": "project",
+      "file": "projects/security-agent-coverage-audit.md",
+      "metrics": [
+        "Audited 9 AWS accounts and the EC2 fleet",
+        "Found 8 unintegrated accounts and 187 unmonitored hosts",
+        "Restored coverage on all 48 production hosts"
       ],
       "experience": "professional"
     },
@@ -763,6 +842,15 @@
       "experience": "academic"
     },
     {
+      "id": "lead-automation-engineer-at-parachute-health",
+      "label": "Lead Automation Engineer at Parachute Health",
+      "type": "role",
+      "file": "roles/lead-automation-engineer-parachute-health.md",
+      "company": "Parachute Health",
+      "dates": "Aug 2026 - Present",
+      "experience": "professional"
+    },
+    {
       "id": "personal-homelab",
       "label": "Personal Homelab",
       "type": "role",
@@ -795,7 +883,7 @@
       "type": "role",
       "file": "roles/software-engineer-at-tt.md",
       "company": "AT&T",
-      "dates": "Jul 2025 - Present",
+      "dates": "Jul 2025 - Aug 2026",
       "experience": "professional"
     },
     {
@@ -844,928 +932,152 @@
   ],
   "edges": [
     {
-      "source": "packer-ami-pipeline",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "python",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "rest-api",
-      "target": "sql"
+      "source": "ml",
+      "target": "streamlit"
     },
     {
       "source": "docker",
-      "target": "software-engineer-at-genmab"
+      "target": "personal-homelab"
+    },
+    {
+      "source": "net",
+      "target": "parcel-tracking-app"
+    },
+    {
+      "source": "infrastructure-validation-tool",
+      "target": "linux"
     },
     {
       "source": "iac",
-      "target": "packer-ami-pipeline"
+      "target": "security-agent-coverage-audit"
     },
     {
-      "source": "dynamodb",
-      "target": "software-engineer-at-artemis-ops"
+      "source": "iac",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "ai-course-mentor",
+      "target": "generative-ai"
+    },
+    {
+      "source": "c",
+      "target": "concurrent-file-transfer-system"
+    },
+    {
+      "source": "go",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "net",
+      "target": "software-engineer-intern-at-ups"
+    },
+    {
+      "source": "n8n-automation-platform",
+      "target": "okta"
+    },
+    {
+      "source": "generative-ai",
+      "target": "n8n-automation-platform"
+    },
+    {
+      "source": "rest-api",
+      "target": "typescript"
+    },
+    {
+      "source": "libvirt",
+      "target": "python"
+    },
+    {
+      "source": "mdm",
+      "target": "zero-touch-vpn-provisioning"
+    },
+    {
+      "source": "azure",
+      "target": "docker"
+    },
+    {
+      "source": "github-actions",
+      "target": "multi-node-homelab"
     },
     {
       "source": "c",
       "target": "project-lead-developer-at-njit"
     },
     {
-      "source": "infrastructure-validation-tool",
-      "target": "linux"
-    },
-    {
-      "source": "openai",
-      "target": "python"
-    },
-    {
-      "source": "project-lead-developer-at-njit",
-      "target": "unity"
-    },
-    {
-      "source": "openai",
-      "target": "software-engineer-at-artemis-ops"
-    },
-    {
-      "source": "linux",
-      "target": "mdm"
-    },
-    {
-      "source": "ai",
-      "target": "ai-compliance-forms"
-    },
-    {
-      "source": "ai",
-      "target": "software-engineer-at-genmab"
-    },
-    {
-      "source": "devops",
-      "target": "docker"
-    },
-    {
-      "source": "bash",
-      "target": "linux"
-    },
-    {
-      "source": "ml",
-      "target": "streamlit"
-    },
-    {
-      "source": "multi-node-homelab",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "ansible",
-      "target": "bash"
-    },
-    {
-      "source": "iac",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "gpu-inference-server",
-      "target": "kubernetes"
-    },
-    {
-      "source": "rag",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "ai-course-mentor",
-      "target": "streamlit"
-    },
-    {
-      "source": "ansible",
-      "target": "docker"
-    },
-    {
-      "source": "rest-api",
-      "target": "site-profile-hub"
-    },
-    {
-      "source": "rest-api",
-      "target": "saas-frontend-refactor"
-    },
-    {
-      "source": "linux",
-      "target": "prometheus"
-    },
-    {
-      "source": "docker",
-      "target": "rest-api"
-    },
-    {
-      "source": "packer",
-      "target": "packer-ami-pipeline"
-    },
-    {
-      "source": "multi-node-homelab",
-      "target": "observability"
-    },
-    {
-      "source": "iac",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "monitoring",
-      "target": "personal-homelab"
-    },
-    {
       "source": "python",
-      "target": "strongswan"
-    },
-    {
-      "source": "software-engineer-at-artemis-ops",
-      "target": "typescript"
-    },
-    {
-      "source": "ci-cd",
-      "target": "linux"
-    },
-    {
-      "source": "redfish-api-server-profiler",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "python",
-      "target": "zero-touch-vpn-provisioning"
-    },
-    {
-      "source": "libvirt",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "docker",
-      "target": "openai"
-    },
-    {
-      "source": "aws",
-      "target": "software-engineer-at-genmab"
-    },
-    {
-      "source": "observability",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "ai-compliance-forms",
-      "target": "typescript"
-    },
-    {
-      "source": "docker",
-      "target": "java"
-    },
-    {
-      "source": "linux",
-      "target": "rest-api"
-    },
-    {
-      "source": "linux",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "concurrent-file-transfer-system",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "ai",
-      "target": "docker"
-    },
-    {
-      "source": "ai",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "generative-ai",
-      "target": "streamlit"
-    },
-    {
-      "source": "python",
-      "target": "streamlit"
-    },
-    {
-      "source": "software-engineer-at-at-t",
-      "target": "strongswan"
-    },
-    {
-      "source": "ml",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "packer",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "software-engineer-at-at-t",
-      "target": "zero-touch-vpn-provisioning"
-    },
-    {
-      "source": "azure",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "docker",
-      "target": "observability"
-    },
-    {
-      "source": "personal-homelab",
-      "target": "tailscale"
-    },
-    {
-      "source": "c",
-      "target": "grpc"
-    },
-    {
-      "source": "infrastructure-validation-tool",
-      "target": "libvirt"
-    },
-    {
-      "source": "aws",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "net",
-      "target": "parcel-tracking-app"
-    },
-    {
-      "source": "couchbase",
-      "target": "parcel-tracking-app"
-    },
-    {
-      "source": "nosql",
-      "target": "rest-api"
-    },
-    {
-      "source": "ai-course-mentor",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "python",
-      "target": "vex-team-programmer"
-    },
-    {
-      "source": "rag-publications-tool",
-      "target": "streamlit"
-    },
-    {
-      "source": "ansible",
-      "target": "terraform"
-    },
-    {
-      "source": "mdm",
-      "target": "python"
-    },
-    {
-      "source": "grafana",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "linux",
-      "target": "observability"
-    },
-    {
-      "source": "ansible",
-      "target": "azure"
-    },
-    {
-      "source": "docker",
-      "target": "generative-ai"
-    },
-    {
-      "source": "react",
-      "target": "rest-api"
-    },
-    {
-      "source": "ci-cd-pipeline-platform",
-      "target": "docker"
-    },
-    {
-      "source": "software-engineer-at-genmab",
-      "target": "streamlit"
-    },
-    {
-      "source": "parcel-tracking-app",
-      "target": "software-engineer-intern-at-ups"
-    },
-    {
-      "source": "c",
-      "target": "linux"
-    },
-    {
-      "source": "ci-cd",
-      "target": "ci-cd-pipeline-platform"
-    },
-    {
-      "source": "concurrent-file-transfer-system",
-      "target": "go"
-    },
-    {
-      "source": "iac",
-      "target": "linux"
-    },
-    {
-      "source": "rest-api",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "github-actions",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "multi-node-homelab",
-      "target": "tailscale"
-    },
-    {
-      "source": "aws",
-      "target": "docker"
-    },
-    {
-      "source": "docker",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "ai-course-mentor",
-      "target": "docker"
-    },
-    {
-      "source": "rag",
-      "target": "software-engineer-at-genmab"
-    },
-    {
-      "source": "monitoring",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "gpu-inference-server",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "rest-api",
-      "target": "software-engineer-intern-at-ups"
-    },
-    {
-      "source": "docker",
-      "target": "github-actions"
-    },
-    {
-      "source": "docker",
-      "target": "python"
-    },
-    {
-      "source": "docker",
-      "target": "ml"
-    },
-    {
-      "source": "python",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "docker",
-      "target": "software-engineer-at-artemis-ops"
-    },
-    {
-      "source": "generative-ai",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "grpc",
-      "target": "protobuf"
-    },
-    {
-      "source": "api",
-      "target": "redfish-api-server-profiler"
-    },
-    {
-      "source": "project-lead-developer-at-njit",
-      "target": "vr-roman-shrines-scenotate"
-    },
-    {
-      "source": "computer-science-tutor",
-      "target": "java"
-    },
-    {
-      "source": "go",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "kubernetes",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "linux",
-      "target": "redfish-api-server-profiler"
-    },
-    {
-      "source": "python",
-      "target": "rag"
-    },
-    {
-      "source": "rest-api",
-      "target": "typescript"
-    },
-    {
-      "source": "docker",
-      "target": "kubernetes"
-    },
-    {
-      "source": "react",
-      "target": "sql"
-    },
-    {
-      "source": "ai-compliance-forms",
-      "target": "dynamodb"
-    },
-    {
-      "source": "libvirt",
-      "target": "linux"
-    },
-    {
-      "source": "linux",
-      "target": "python"
-    },
-    {
-      "source": "python",
-      "target": "vr-roman-shrines-scenotate"
-    },
-    {
-      "source": "ai",
-      "target": "python"
-    },
-    {
-      "source": "gpu-inference-server",
-      "target": "tailscale"
-    },
-    {
-      "source": "linux",
       "target": "vpn"
     },
     {
-      "source": "ansible",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "c",
-      "target": "concurrent-file-transfer-system"
-    },
-    {
-      "source": "vpn",
-      "target": "zero-touch-vpn-provisioning"
-    },
-    {
-      "source": "infrastructure-validation-tool",
-      "target": "redfish-api-server-profiler"
-    },
-    {
-      "source": "generative-ai",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "computer-science-tutor",
-      "target": "sql"
-    },
-    {
-      "source": "generative-ai",
-      "target": "gpu-inference-server"
-    },
-    {
-      "source": "docker",
-      "target": "go"
-    },
-    {
-      "source": "ml",
-      "target": "software-engineer-at-genmab"
-    },
-    {
-      "source": "nosql",
-      "target": "python"
-    },
-    {
-      "source": "openai",
-      "target": "streamlit"
-    },
-    {
-      "source": "saas-frontend-refactor",
-      "target": "typescript"
-    },
-    {
-      "source": "go",
-      "target": "grpc"
-    },
-    {
-      "source": "application-development-intern-at-colgate-palmolive",
-      "target": "typescript"
-    },
-    {
-      "source": "api",
-      "target": "docker"
-    },
-    {
-      "source": "software-engineer-intern-at-ups",
-      "target": "sql"
-    },
-    {
-      "source": "gpu-inference-server",
-      "target": "linux"
+      "source": "aws",
+      "target": "security-agent-coverage-audit"
     },
     {
       "source": "mdm",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "project-lead-developer-at-njit",
-      "target": "sql"
-    },
-    {
-      "source": "aws",
-      "target": "terraform"
-    },
-    {
-      "source": "site-profile-hub",
-      "target": "typescript"
-    },
-    {
-      "source": "saas-frontend-refactor",
-      "target": "software-engineer-at-artemis-ops"
-    },
-    {
-      "source": "parcel-tracking-app",
-      "target": "react"
-    },
-    {
-      "source": "concurrent-file-transfer-system",
-      "target": "ms-computer-science-georgia-tech"
-    },
-    {
-      "source": "react",
-      "target": "site-profile-hub"
-    },
-    {
-      "source": "cloudflare",
-      "target": "tailscale"
-    },
-    {
-      "source": "computer-science-tutor",
       "target": "python"
     },
     {
-      "source": "docker",
-      "target": "infrastructure-validation-tool"
-    },
-    {
-      "source": "kubernetes",
-      "target": "terraform"
-    },
-    {
-      "source": "linux",
-      "target": "packer-ami-pipeline"
-    },
-    {
-      "source": "c",
-      "target": "net"
-    },
-    {
-      "source": "ai-compliance-forms",
-      "target": "docker"
-    },
-    {
-      "source": "net",
-      "target": "rest-api"
+      "source": "python",
+      "target": "software-engineer-at-at-t"
     },
     {
       "source": "ansible",
       "target": "cloud-computing"
     },
     {
-      "source": "couchbase",
-      "target": "rest-api"
-    },
-    {
-      "source": "c",
-      "target": "c-language"
-    },
-    {
-      "source": "ci-cd-pipeline-platform",
-      "target": "devops"
-    },
-    {
-      "source": "docker",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "ansible",
-      "target": "aws"
-    },
-    {
-      "source": "ikev2",
-      "target": "python"
-    },
-    {
       "source": "redux",
-      "target": "rest-api"
-    },
-    {
-      "source": "bash",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "project-lead-developer-at-njit",
-      "target": "python"
-    },
-    {
-      "source": "python",
-      "target": "software-engineer-at-genmab"
-    },
-    {
-      "source": "generative-ai",
-      "target": "software-engineer-at-genmab"
-    },
-    {
-      "source": "concurrent-file-transfer-system",
-      "target": "grpc"
-    },
-    {
-      "source": "aws",
-      "target": "packer"
+      "target": "saas-frontend-refactor"
     },
     {
       "source": "ansible",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "cloudflare",
       "target": "linux"
-    },
-    {
-      "source": "python",
-      "target": "redfish-api-server-profiler"
-    },
-    {
-      "source": "linux",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "c-language",
-      "target": "concurrent-file-transfer-system"
-    },
-    {
-      "source": "openai",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "python",
-      "target": "vpn"
-    },
-    {
-      "source": "infrastructure-validation-tool",
-      "target": "observability"
-    },
-    {
-      "source": "ci-cd-pipeline-platform",
-      "target": "packer-ami-pipeline"
-    },
-    {
-      "source": "dynamodb",
-      "target": "rest-api"
-    },
-    {
-      "source": "python",
-      "target": "vex-robotics-programming"
-    },
-    {
-      "source": "application-development-intern-at-colgate-palmolive",
-      "target": "react"
-    },
-    {
-      "source": "concurrent-file-transfer-system",
-      "target": "linux"
-    },
-    {
-      "source": "rag-publications-tool",
-      "target": "software-engineer-at-genmab"
-    },
-    {
-      "source": "c",
-      "target": "vex-team-programmer"
-    },
-    {
-      "source": "github-actions",
-      "target": "packer-ami-pipeline"
-    },
-    {
-      "source": "ansible",
-      "target": "kubernetes"
-    },
-    {
-      "source": "aws",
-      "target": "packer-ami-pipeline"
-    },
-    {
-      "source": "ai-course-mentor",
-      "target": "openai"
-    },
-    {
-      "source": "mdm",
-      "target": "zero-touch-vpn-provisioning"
-    },
-    {
-      "source": "ci-cd",
-      "target": "docker"
-    },
-    {
-      "source": "ci-cd",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "parcel-tracking-app",
-      "target": "rest-api"
-    },
-    {
-      "source": "linux",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "redux",
-      "target": "sql"
-    },
-    {
-      "source": "ansible",
-      "target": "tailscale"
-    },
-    {
-      "source": "software-engineer-at-at-t",
-      "target": "vpn"
-    },
-    {
-      "source": "ci-cd-pipeline-platform",
-      "target": "iac"
-    },
-    {
-      "source": "nosql",
-      "target": "software-engineer-intern-at-ups"
-    },
-    {
-      "source": "rest-api",
-      "target": "unity"
-    },
-    {
-      "source": "ci-cd",
-      "target": "packer-ami-pipeline"
-    },
-    {
-      "source": "ci-cd-pipeline-platform",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "ai",
-      "target": "software-engineer-at-artemis-ops"
-    },
-    {
-      "source": "github-actions",
-      "target": "iac"
-    },
-    {
-      "source": "github-actions",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "aws",
-      "target": "software-engineer-at-at-t"
     },
     {
       "source": "ai-compliance-forms",
-      "target": "python"
-    },
-    {
-      "source": "infrastructure-validation-tool",
-      "target": "python"
-    },
-    {
-      "source": "personal-homelab",
-      "target": "prometheus"
-    },
-    {
-      "source": "linux",
-      "target": "tailscale"
-    },
-    {
-      "source": "grafana",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "sql",
-      "target": "typescript"
-    },
-    {
-      "source": "couchbase",
-      "target": "python"
-    },
-    {
-      "source": "ai-course-mentor",
       "target": "generative-ai"
     },
     {
-      "source": "nosql",
-      "target": "software-engineer-at-artemis-ops"
+      "source": "gpu-inference-server",
+      "target": "personal-homelab"
     },
     {
-      "source": "linux",
-      "target": "strongswan"
+      "source": "concurrent-file-transfer-system",
+      "target": "ms-computer-science-georgia-tech"
     },
     {
-      "source": "parcel-tracking-app",
+      "source": "computer-science-tutor",
       "target": "sql"
     },
     {
-      "source": "devops",
+      "source": "azure",
       "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "docker",
-      "target": "linux"
-    },
-    {
-      "source": "ikev2",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "c",
-      "target": "unity"
-    },
-    {
-      "source": "c",
-      "target": "vr-roman-shrines-scenotate"
     },
     {
       "source": "ml",
       "target": "python"
     },
     {
-      "source": "c-language",
-      "target": "linux"
+      "source": "iac",
+      "target": "packer"
     },
     {
-      "source": "linux",
-      "target": "zero-touch-vpn-provisioning"
-    },
-    {
-      "source": "redux",
-      "target": "software-engineer-at-artemis-ops"
-    },
-    {
-      "source": "github-actions",
+      "source": "docker",
       "target": "multi-node-homelab"
     },
     {
-      "source": "react",
-      "target": "software-engineer-at-artemis-ops"
-    },
-    {
       "source": "c",
-      "target": "docker"
+      "target": "vex-robotics-programming"
     },
     {
-      "source": "redux",
-      "target": "saas-frontend-refactor"
-    },
-    {
-      "source": "vex-robotics-programming",
-      "target": "vex-team-programmer"
-    },
-    {
-      "source": "cloudflare",
-      "target": "gpu-inference-server"
-    },
-    {
-      "source": "iac",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "react",
-      "target": "saas-frontend-refactor"
-    },
-    {
-      "source": "application-development-intern-at-colgate-palmolive",
-      "target": "rest-api"
-    },
-    {
-      "source": "python",
-      "target": "sql"
-    },
-    {
-      "source": "ai",
-      "target": "streamlit"
-    },
-    {
-      "source": "go",
-      "target": "linux"
-    },
-    {
-      "source": "ansible",
-      "target": "iac"
-    },
-    {
-      "source": "ai-course-mentor",
+      "source": "docker",
       "target": "python"
+    },
+    {
+      "source": "docker",
+      "target": "grafana"
+    },
+    {
+      "source": "ai-compliance-forms",
+      "target": "software-engineer-at-artemis-ops"
     },
     {
       "source": "multi-node-homelab",
@@ -1776,20 +1088,48 @@
       "target": "docker"
     },
     {
-      "source": "openai",
-      "target": "software-engineer-at-genmab"
+      "source": "iac",
+      "target": "personal-homelab"
     },
     {
-      "source": "dynamodb",
-      "target": "python"
+      "source": "okta-terraform-migration",
+      "target": "terraform"
     },
     {
-      "source": "ci-cd",
-      "target": "multi-node-homelab"
+      "source": "cloudflare",
+      "target": "tailscale"
     },
     {
-      "source": "kubernetes",
-      "target": "multi-node-homelab"
+      "source": "generative-ai",
+      "target": "software-engineer-at-artemis-ops"
+    },
+    {
+      "source": "python",
+      "target": "vex-robotics-programming"
+    },
+    {
+      "source": "redfish-api-server-profiler",
+      "target": "rest-api"
+    },
+    {
+      "source": "api",
+      "target": "redfish-api-server-profiler"
+    },
+    {
+      "source": "rag-publications-tool",
+      "target": "streamlit"
+    },
+    {
+      "source": "linux",
+      "target": "packer-ami-pipeline"
+    },
+    {
+      "source": "ai",
+      "target": "software-engineer-at-artemis-ops"
+    },
+    {
+      "source": "ai-course-mentor",
+      "target": "openai"
     },
     {
       "source": "ci-cd",
@@ -1797,222 +1137,634 @@
     },
     {
       "source": "c",
-      "target": "protobuf"
-    },
-    {
-      "source": "ai-compliance-forms",
-      "target": "openai"
-    },
-    {
-      "source": "infrastructure-validation-tool",
-      "target": "packer-ami-pipeline"
-    },
-    {
-      "source": "c",
       "target": "computer-science-tutor"
     },
     {
-      "source": "redfish-api-server-profiler",
+      "source": "linux",
       "target": "rest-api"
     },
     {
-      "source": "azure",
-      "target": "ci-cd-pipeline-platform"
+      "source": "linux",
+      "target": "strongswan"
     },
     {
-      "source": "api",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "grafana",
-      "target": "linux"
-    },
-    {
-      "source": "docker",
-      "target": "prometheus"
-    },
-    {
-      "source": "docker",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "ai-compliance-forms",
-      "target": "nosql"
-    },
-    {
-      "source": "generative-ai",
-      "target": "python"
-    },
-    {
-      "source": "java",
-      "target": "linux"
-    },
-    {
-      "source": "concurrent-file-transfer-system",
-      "target": "protobuf"
-    },
-    {
-      "source": "generative-ai",
+      "source": "dynamodb",
       "target": "software-engineer-at-artemis-ops"
     },
     {
-      "source": "docker",
-      "target": "rag"
-    },
-    {
-      "source": "infrastructure-validation-tool",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "azure",
-      "target": "docker"
-    },
-    {
-      "source": "bash",
-      "target": "infrastructure-validation-tool"
-    },
-    {
-      "source": "ikev2",
-      "target": "zero-touch-vpn-provisioning"
-    },
-    {
-      "source": "unity",
-      "target": "vr-roman-shrines-scenotate"
-    },
-    {
       "source": "iac",
-      "target": "terraform"
-    },
-    {
-      "source": "ai",
-      "target": "rag-publications-tool"
-    },
-    {
-      "source": "personal-homelab",
-      "target": "terraform"
-    },
-    {
-      "source": "ai-compliance-forms",
-      "target": "generative-ai"
-    },
-    {
-      "source": "bash",
-      "target": "software-engineer-at-at-t"
-    },
-    {
-      "source": "docker",
-      "target": "personal-homelab"
+      "target": "packer-ami-pipeline"
     },
     {
       "source": "gpu-inference-server",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "react",
+      "target": "saas-frontend-refactor"
+    },
+    {
+      "source": "python",
+      "target": "streamlit"
+    },
+    {
+      "source": "docker",
+      "target": "monitoring"
+    },
+    {
+      "source": "rest-api",
+      "target": "site-profile-hub"
+    },
+    {
+      "source": "vex-robotics-programming",
+      "target": "vex-team-programmer"
+    },
+    {
+      "source": "multi-node-homelab",
       "target": "personal-homelab"
-    },
-    {
-      "source": "sql",
-      "target": "vr-roman-shrines-scenotate"
-    },
-    {
-      "source": "docker",
-      "target": "gpu-inference-server"
-    },
-    {
-      "source": "docker",
-      "target": "grafana"
     },
     {
       "source": "devops",
       "target": "linux"
     },
     {
-      "source": "ikev2",
-      "target": "linux"
-    },
-    {
-      "source": "couchbase",
-      "target": "software-engineer-intern-at-ups"
-    },
-    {
-      "source": "net",
-      "target": "software-engineer-intern-at-ups"
+      "source": "ai",
+      "target": "ai-compliance-forms"
     },
     {
       "source": "docker",
-      "target": "monitoring"
+      "target": "observability"
     },
     {
-      "source": "c",
-      "target": "vex-robotics-programming"
-    },
-    {
-      "source": "react",
-      "target": "software-engineer-intern-at-ups"
-    },
-    {
-      "source": "go",
-      "target": "personal-homelab"
-    },
-    {
-      "source": "application-development-intern-at-colgate-palmolive",
-      "target": "site-profile-hub"
-    },
-    {
-      "source": "ansible",
-      "target": "linux"
-    },
-    {
-      "source": "ai",
-      "target": "gpu-inference-server"
-    },
-    {
-      "source": "bash",
-      "target": "multi-node-homelab"
-    },
-    {
-      "source": "ai-compliance-forms",
+      "source": "openai",
       "target": "software-engineer-at-artemis-ops"
     },
     {
-      "source": "multi-node-homelab",
-      "target": "terraform"
+      "source": "ci-cd",
+      "target": "lead-automation-engineer-at-parachute-health"
+    },
+    {
+      "source": "computer-science-tutor",
+      "target": "java"
     },
     {
       "source": "linux",
-      "target": "monitoring"
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "site-profile-hub",
+      "target": "typescript"
     },
     {
       "source": "ci-cd",
-      "target": "software-engineer-at-at-t"
+      "target": "docker"
     },
     {
-      "source": "ci-cd",
-      "target": "iac"
+      "source": "aws",
+      "target": "packer-ami-pipeline"
+    },
+    {
+      "source": "redux",
+      "target": "sql"
     },
     {
       "source": "iac",
-      "target": "packer"
+      "target": "terraform"
     },
     {
-      "source": "strongswan",
-      "target": "zero-touch-vpn-provisioning"
-    },
-    {
-      "source": "rag",
-      "target": "streamlit"
-    },
-    {
-      "source": "nosql",
-      "target": "parcel-tracking-app"
+      "source": "packer-ami-pipeline",
+      "target": "software-engineer-at-at-t"
     },
     {
       "source": "cloudflare",
       "target": "docker"
     },
     {
+      "source": "c",
+      "target": "unity"
+    },
+    {
+      "source": "iac",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "okta",
+      "target": "terraform"
+    },
+    {
+      "source": "rag-publications-tool",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "gpu-inference-server",
+      "target": "kubernetes"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "n8n"
+    },
+    {
+      "source": "libvirt",
+      "target": "linux"
+    },
+    {
+      "source": "observability",
+      "target": "security-agent-coverage-audit"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "n8n-automation-platform"
+    },
+    {
+      "source": "ci-cd",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "python",
+      "target": "zero-touch-vpn-provisioning"
+    },
+    {
+      "source": "security-agent-coverage-audit",
+      "target": "terraform"
+    },
+    {
+      "source": "infrastructure-validation-tool",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "ai-course-mentor",
+      "target": "docker"
+    },
+    {
+      "source": "multi-node-homelab",
+      "target": "terraform"
+    },
+    {
+      "source": "c",
+      "target": "net"
+    },
+    {
+      "source": "sql",
+      "target": "vr-roman-shrines-scenotate"
+    },
+    {
+      "source": "generative-ai",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "personal-homelab",
+      "target": "prometheus"
+    },
+    {
+      "source": "concurrent-file-transfer-system",
+      "target": "go"
+    },
+    {
+      "source": "ai-compliance-forms",
+      "target": "dynamodb"
+    },
+    {
+      "source": "couchbase",
+      "target": "parcel-tracking-app"
+    },
+    {
+      "source": "ai",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "ansible",
+      "target": "iac"
+    },
+    {
+      "source": "nosql",
+      "target": "python"
+    },
+    {
+      "source": "couchbase",
+      "target": "rest-api"
+    },
+    {
+      "source": "c",
+      "target": "vex-team-programmer"
+    },
+    {
+      "source": "react",
+      "target": "sql"
+    },
+    {
+      "source": "ai-compliance-forms",
+      "target": "docker"
+    },
+    {
+      "source": "couchbase",
+      "target": "software-engineer-intern-at-ups"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "okta"
+    },
+    {
+      "source": "n8n",
+      "target": "n8n-automation-platform"
+    },
+    {
+      "source": "ai-compliance-forms",
+      "target": "typescript"
+    },
+    {
+      "source": "generative-ai",
+      "target": "lead-automation-engineer-at-parachute-health"
+    },
+    {
+      "source": "openai",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "project-lead-developer-at-njit",
+      "target": "unity"
+    },
+    {
+      "source": "software-engineer-at-at-t",
+      "target": "zero-touch-vpn-provisioning"
+    },
+    {
+      "source": "ci-cd",
+      "target": "claude-apps-deployment-pipeline"
+    },
+    {
+      "source": "python",
+      "target": "redfish-api-server-profiler"
+    },
+    {
+      "source": "c-language",
+      "target": "linux"
+    },
+    {
+      "source": "project-lead-developer-at-njit",
+      "target": "python"
+    },
+    {
+      "source": "ansible",
+      "target": "bash"
+    },
+    {
+      "source": "python",
+      "target": "sql"
+    },
+    {
+      "source": "azure",
+      "target": "ci-cd-pipeline-platform"
+    },
+    {
+      "source": "python",
+      "target": "vex-team-programmer"
+    },
+    {
+      "source": "ai",
+      "target": "docker"
+    },
+    {
+      "source": "observability",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "generative-ai",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "ci-cd",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "rest-api",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "docker",
+      "target": "rest-api"
+    },
+    {
       "source": "cloudflare",
       "target": "personal-homelab"
     },
     {
+      "source": "ai",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "gpu-inference-server",
+      "target": "linux"
+    },
+    {
+      "source": "packer",
+      "target": "packer-ami-pipeline"
+    },
+    {
+      "source": "multi-node-homelab",
+      "target": "observability"
+    },
+    {
+      "source": "linux",
+      "target": "mdm"
+    },
+    {
+      "source": "redux",
+      "target": "rest-api"
+    },
+    {
+      "source": "devops",
+      "target": "docker"
+    },
+    {
+      "source": "bash",
+      "target": "linux"
+    },
+    {
+      "source": "concurrent-file-transfer-system",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "docker",
+      "target": "openai"
+    },
+    {
+      "source": "ci-cd",
+      "target": "packer-ami-pipeline"
+    },
+    {
+      "source": "n8n",
+      "target": "okta"
+    },
+    {
+      "source": "java",
+      "target": "linux"
+    },
+    {
+      "source": "packer",
+      "target": "terraform"
+    },
+    {
+      "source": "openai",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "grafana",
+      "target": "linux"
+    },
+    {
+      "source": "saas-frontend-refactor",
+      "target": "software-engineer-at-artemis-ops"
+    },
+    {
+      "source": "c",
+      "target": "linux"
+    },
+    {
+      "source": "go",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "vpn",
+      "target": "zero-touch-vpn-provisioning"
+    },
+    {
+      "source": "personal-homelab",
+      "target": "tailscale"
+    },
+    {
+      "source": "react",
+      "target": "software-engineer-at-artemis-ops"
+    },
+    {
+      "source": "project-lead-developer-at-njit",
+      "target": "sql"
+    },
+    {
+      "source": "software-engineer-at-at-t",
+      "target": "vpn"
+    },
+    {
+      "source": "iac",
+      "target": "okta-terraform-migration"
+    },
+    {
+      "source": "personal-homelab",
+      "target": "terraform"
+    },
+    {
+      "source": "devops",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "github-actions",
+      "target": "lead-automation-engineer-at-parachute-health"
+    },
+    {
+      "source": "okta",
+      "target": "okta-terraform-migration"
+    },
+    {
+      "source": "unity",
+      "target": "vr-roman-shrines-scenotate"
+    },
+    {
+      "source": "ci-cd",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "ansible",
+      "target": "aws"
+    },
+    {
+      "source": "docker",
+      "target": "kubernetes"
+    },
+    {
+      "source": "monitoring",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "ci-cd-pipeline-platform",
+      "target": "iac"
+    },
+    {
+      "source": "ci-cd-pipeline-platform",
+      "target": "devops"
+    },
+    {
+      "source": "github-actions",
+      "target": "iac"
+    },
+    {
       "source": "libvirt",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "application-development-intern-at-colgate-palmolive",
+      "target": "react"
+    },
+    {
+      "source": "github-actions",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "ikev2",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "react",
+      "target": "rest-api"
+    },
+    {
+      "source": "react",
+      "target": "software-engineer-intern-at-ups"
+    },
+    {
+      "source": "generative-ai",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "rag",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "ansible",
+      "target": "tailscale"
+    },
+    {
+      "source": "generative-ai",
+      "target": "streamlit"
+    },
+    {
+      "source": "ai",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "rest-api",
+      "target": "saas-frontend-refactor"
+    },
+    {
+      "source": "ci-cd",
+      "target": "ci-cd-pipeline-platform"
+    },
+    {
+      "source": "n8n-automation-platform",
+      "target": "python"
+    },
+    {
+      "source": "ai",
+      "target": "streamlit"
+    },
+    {
+      "source": "docker",
+      "target": "gpu-inference-server"
+    },
+    {
+      "source": "python",
+      "target": "strongswan"
+    },
+    {
+      "source": "linux",
+      "target": "tailscale"
+    },
+    {
+      "source": "infrastructure-validation-tool",
+      "target": "observability"
+    },
+    {
+      "source": "nosql",
+      "target": "parcel-tracking-app"
+    },
+    {
+      "source": "rest-api",
+      "target": "unity"
+    },
+    {
+      "source": "ai-compliance-forms",
+      "target": "nosql"
+    },
+    {
+      "source": "openai",
+      "target": "streamlit"
+    },
+    {
+      "source": "ai-compliance-forms",
+      "target": "python"
+    },
+    {
+      "source": "docker",
+      "target": "generative-ai"
+    },
+    {
+      "source": "rag",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "api",
+      "target": "linux"
+    },
+    {
+      "source": "software-engineer-intern-at-ups",
+      "target": "sql"
+    },
+    {
+      "source": "nosql",
+      "target": "rest-api"
+    },
+    {
+      "source": "ansible",
+      "target": "docker"
+    },
+    {
+      "source": "nosql",
+      "target": "software-engineer-intern-at-ups"
+    },
+    {
+      "source": "ai-course-mentor",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "cloudflare",
+      "target": "gpu-inference-server"
+    },
+    {
+      "source": "generative-ai",
+      "target": "python"
+    },
+    {
+      "source": "c",
+      "target": "vr-roman-shrines-scenotate"
+    },
+    {
+      "source": "github-actions",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "concurrent-file-transfer-system",
+      "target": "linux"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "security-agent-coverage-audit"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "observability"
+    },
+    {
+      "source": "docker",
+      "target": "linux"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "docker",
+      "target": "software-engineer-at-artemis-ops"
+    },
+    {
+      "source": "ai",
       "target": "python"
     },
     {
@@ -2020,21 +1772,513 @@
       "target": "protobuf"
     },
     {
-      "source": "packer",
+      "source": "docker",
+      "target": "java"
+    },
+    {
+      "source": "software-engineer-at-at-t",
+      "target": "strongswan"
+    },
+    {
+      "source": "bash",
+      "target": "infrastructure-validation-tool"
+    },
+    {
+      "source": "dynamodb",
+      "target": "python"
+    },
+    {
+      "source": "application-development-intern-at-colgate-palmolive",
+      "target": "rest-api"
+    },
+    {
+      "source": "kubernetes",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "redux",
+      "target": "software-engineer-at-artemis-ops"
+    },
+    {
+      "source": "c",
+      "target": "docker"
+    },
+    {
+      "source": "go",
+      "target": "linux"
+    },
+    {
+      "source": "hashicorp-vault",
+      "target": "lead-automation-engineer-at-parachute-health"
+    },
+    {
+      "source": "redfish-api-server-profiler",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "strongswan",
+      "target": "zero-touch-vpn-provisioning"
+    },
+    {
+      "source": "sql",
+      "target": "typescript"
+    },
+    {
+      "source": "python",
+      "target": "vr-roman-shrines-scenotate"
+    },
+    {
+      "source": "saas-frontend-refactor",
+      "target": "typescript"
+    },
+    {
+      "source": "bash",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "openai",
+      "target": "python"
+    },
+    {
+      "source": "claude-apps-deployment-pipeline",
+      "target": "generative-ai"
+    },
+    {
+      "source": "linux",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "claude-apps-deployment-pipeline",
+      "target": "okta"
+    },
+    {
+      "source": "go",
+      "target": "grpc"
+    },
+    {
+      "source": "rest-api",
+      "target": "sql"
+    },
+    {
+      "source": "aws",
+      "target": "lead-automation-engineer-at-parachute-health"
+    },
+    {
+      "source": "ci-cd",
+      "target": "linux"
+    },
+    {
+      "source": "infrastructure-validation-tool",
+      "target": "libvirt"
+    },
+    {
+      "source": "aws",
+      "target": "docker"
+    },
+    {
+      "source": "cloudflare",
+      "target": "linux"
+    },
+    {
+      "source": "ci-cd",
+      "target": "okta-terraform-migration"
+    },
+    {
+      "source": "aws",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "net",
+      "target": "rest-api"
+    },
+    {
+      "source": "python",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "ikev2",
+      "target": "zero-touch-vpn-provisioning"
+    },
+    {
+      "source": "linux",
+      "target": "prometheus"
+    },
+    {
+      "source": "iac",
+      "target": "okta"
+    },
+    {
+      "source": "grpc",
+      "target": "protobuf"
+    },
+    {
+      "source": "hashicorp-vault",
+      "target": "okta"
+    },
+    {
+      "source": "ikev2",
+      "target": "python"
+    },
+    {
+      "source": "couchbase",
+      "target": "python"
+    },
+    {
+      "source": "kubernetes",
       "target": "terraform"
     },
     {
-      "source": "api",
+      "source": "aws",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "c",
+      "target": "protobuf"
+    },
+    {
+      "source": "claude-apps-deployment-pipeline",
+      "target": "hashicorp-vault"
+    },
+    {
+      "source": "generative-ai",
+      "target": "gpu-inference-server"
+    },
+    {
+      "source": "infrastructure-validation-tool",
+      "target": "packer-ami-pipeline"
+    },
+    {
+      "source": "kubernetes",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "project-lead-developer-at-njit",
+      "target": "vr-roman-shrines-scenotate"
+    },
+    {
+      "source": "parcel-tracking-app",
+      "target": "sql"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "okta-terraform-migration"
+    },
+    {
+      "source": "rag",
+      "target": "streamlit"
+    },
+    {
+      "source": "ai",
+      "target": "gpu-inference-server"
+    },
+    {
+      "source": "iac",
       "target": "linux"
+    },
+    {
+      "source": "ai-course-mentor",
+      "target": "streamlit"
+    },
+    {
+      "source": "ansible",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "ml",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "ci-cd-pipeline-platform",
+      "target": "docker"
+    },
+    {
+      "source": "docker",
+      "target": "ml"
+    },
+    {
+      "source": "docker",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "bash",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "c",
+      "target": "grpc"
+    },
+    {
+      "source": "parcel-tracking-app",
+      "target": "react"
+    },
+    {
+      "source": "linux",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "docker",
+      "target": "github-actions"
+    },
+    {
+      "source": "infrastructure-validation-tool",
+      "target": "python"
+    },
+    {
+      "source": "grafana",
+      "target": "personal-homelab"
+    },
+    {
+      "source": "api",
+      "target": "docker"
+    },
+    {
+      "source": "software-engineer-at-artemis-ops",
+      "target": "typescript"
+    },
+    {
+      "source": "application-development-intern-at-colgate-palmolive",
+      "target": "typescript"
+    },
+    {
+      "source": "docker",
+      "target": "rag"
+    },
+    {
+      "source": "ci-cd-pipeline-platform",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "aws",
+      "target": "packer"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "terraform"
+    },
+    {
+      "source": "react",
+      "target": "site-profile-hub"
+    },
+    {
+      "source": "mdm",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "gpu-inference-server",
+      "target": "tailscale"
+    },
+    {
+      "source": "ml",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "ansible",
+      "target": "terraform"
+    },
+    {
+      "source": "lead-automation-engineer-at-parachute-health",
+      "target": "python"
+    },
+    {
+      "source": "nosql",
+      "target": "software-engineer-at-artemis-ops"
+    },
+    {
+      "source": "ai-course-mentor",
+      "target": "python"
+    },
+    {
+      "source": "api",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "docker",
+      "target": "rag-publications-tool"
+    },
+    {
+      "source": "ansible",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "docker",
+      "target": "infrastructure-validation-tool"
+    },
+    {
+      "source": "rest-api",
+      "target": "software-engineer-intern-at-ups"
+    },
+    {
+      "source": "ansible",
+      "target": "azure"
+    },
+    {
+      "source": "linux",
+      "target": "zero-touch-vpn-provisioning"
+    },
+    {
+      "source": "infrastructure-validation-tool",
+      "target": "redfish-api-server-profiler"
+    },
+    {
+      "source": "bash",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "docker",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "linux",
+      "target": "python"
+    },
+    {
+      "source": "monitoring",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "ai-compliance-forms",
+      "target": "openai"
+    },
+    {
+      "source": "hashicorp-vault",
+      "target": "terraform"
+    },
+    {
+      "source": "grafana",
+      "target": "multi-node-homelab"
+    },
+    {
+      "source": "packer",
+      "target": "software-engineer-at-at-t"
+    },
+    {
+      "source": "ansible",
+      "target": "kubernetes"
+    },
+    {
+      "source": "concurrent-file-transfer-system",
+      "target": "protobuf"
+    },
+    {
+      "source": "claude-apps-deployment-pipeline",
+      "target": "lead-automation-engineer-at-parachute-health"
+    },
+    {
+      "source": "dynamodb",
+      "target": "rest-api"
+    },
+    {
+      "source": "ci-cd",
+      "target": "iac"
+    },
+    {
+      "source": "docker",
+      "target": "prometheus"
+    },
+    {
+      "source": "n8n",
+      "target": "python"
+    },
+    {
+      "source": "parcel-tracking-app",
+      "target": "rest-api"
+    },
+    {
+      "source": "aws",
+      "target": "terraform"
+    },
+    {
+      "source": "ikev2",
+      "target": "linux"
+    },
+    {
+      "source": "parcel-tracking-app",
+      "target": "software-engineer-intern-at-ups"
+    },
+    {
+      "source": "c-language",
+      "target": "concurrent-file-transfer-system"
+    },
+    {
+      "source": "github-actions",
+      "target": "okta-terraform-migration"
+    },
+    {
+      "source": "aws",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "python",
+      "target": "software-engineer-at-genmab"
+    },
+    {
+      "source": "c",
+      "target": "c-language"
+    },
+    {
+      "source": "multi-node-homelab",
+      "target": "tailscale"
+    },
+    {
+      "source": "iac",
+      "target": "lead-automation-engineer-at-parachute-health"
+    },
+    {
+      "source": "concurrent-file-transfer-system",
+      "target": "grpc"
+    },
+    {
+      "source": "application-development-intern-at-colgate-palmolive",
+      "target": "site-profile-hub"
+    },
+    {
+      "source": "linux",
+      "target": "redfish-api-server-profiler"
+    },
+    {
+      "source": "ci-cd-pipeline-platform",
+      "target": "packer-ami-pipeline"
+    },
+    {
+      "source": "linux",
+      "target": "monitoring"
+    },
+    {
+      "source": "linux",
+      "target": "vpn"
+    },
+    {
+      "source": "python",
+      "target": "rag"
+    },
+    {
+      "source": "github-actions",
+      "target": "packer-ami-pipeline"
+    },
+    {
+      "source": "software-engineer-at-genmab",
+      "target": "streamlit"
+    },
+    {
+      "source": "linux",
+      "target": "observability"
+    },
+    {
+      "source": "computer-science-tutor",
+      "target": "python"
+    },
+    {
+      "source": "docker",
+      "target": "go"
     }
   ],
   "meta": {
-    "total_nodes": 76,
-    "total_edges": 296,
+    "total_nodes": 84,
+    "total_edges": 335,
     "types": {
-      "skill": 49,
-      "project": 16,
-      "role": 9,
+      "skill": 52,
+      "project": 20,
+      "role": 10,
       "education": 2
     }
   }
